@@ -1,0 +1,3 @@
+# Exposure and risk diagnostics
+
+`exposure_diagnostics.py` reconstructs a daily 50% target passive portfolio using the same self-financing transaction-cost fixed-point rule as the 100% reference, which is independently reconciled against the main-study daily records. The diagnostic is post-hoc, uses the frozen paths and parameters, and does not change any strategy or run a new search. The 50% target is not an exact volatility match. Beta is the OLS slope against same-path full-passive net returns, and alpha is 252 times the daily regression intercept, a descriptive estimate only. See `../docs/METHODS.md` for aggregation details. Reproduce in a separate directory using `../reproduce.py`. No real-market alpha claim.

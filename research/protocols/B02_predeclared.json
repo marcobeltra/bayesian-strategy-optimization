@@ -1,0 +1,17 @@
+{
+  "status": "frozen at B01; no B02 benchmark executed",
+  "objective": "negative Branin, maximize; regret = -0.39788735772973816 - best objective",
+  "bounds": [[-5,10],[0,15]],
+  "search_seeds": [21001,21002,21003,21004,21005,21006,21007,21008,21009,21010],
+  "methods": ["bo","random","sobol"],
+  "initial_unique": 16,
+  "total_unique_per_method_per_seed": 48,
+  "pool_size": 512,
+  "common_initial": "same scrambled Sobol sequence replayed, common objective values verified; counted in each budget",
+  "sobol_continuation": "same unmodified sequence; additional power-of-two blocks; rejected candidates skipped",
+  "gp": "normalized y; fixed physical domain scaling; ConstantKernel * Matern nu=2.5 ARD; alpha=1e-6; one optimizer restart; explicit derived GP seed",
+  "ei": "xi=0.01; maximize on 512 random proposals plus 3 L-BFGS-B refinements; canonical point rescored; zero sigma uses deterministic improvement limit",
+  "failure_policy": "reject invalid and duplicates before objective; report proposal counts, unique/attempted/failed calls, objective/model/acquisition/wall time; abort failed objective, preserve ledger; report all runs, no replacements",
+  "figures": "first seed 21001 for trajectory; paired median/IQR regret across all seeds; all final regrets; independent 1D GP/EI illustration not benchmark evidence",
+  "scope": "one mathematical function; no claims about universal BO superiority"
+}

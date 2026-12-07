@@ -1,0 +1,1294 @@
+{
+  "rows": [
+    {
+      "evaluation": 1,
+      "stage": "initial",
+      "params": [
+        28.0,
+        32.0,
+        63.24
+      ],
+      "scaled": [
+        0.5111111111111111,
+        0.15,
+        0.5296000000000001
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.25249564784423734,
+      "seconds": 0.0011889689999406983
+    },
+    {
+      "evaluation": 2,
+      "stage": "initial",
+      "params": [
+        12.0,
+        88.0,
+        51.43
+      ],
+      "scaled": [
+        0.15555555555555556,
+        0.85,
+        0.05719999999999999
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.35236611843298854,
+      "seconds": 0.0010310210000170628
+    },
+    {
+      "evaluation": 3,
+      "stage": "initial",
+      "params": [
+        18.0,
+        51.0,
+        71.9
+      ],
+      "scaled": [
+        0.28888888888888886,
+        0.3875,
+        0.8760000000000002
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.4125639816437117,
+      "seconds": 0.0013357699999687611
+    },
+    {
+      "evaluation": 4,
+      "stage": "initial",
+      "params": [
+        45.0,
+        68.0,
+        60.3
+      ],
+      "scaled": [
+        0.8888888888888888,
+        0.6,
+        0.41199999999999987
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.45256339010649443,
+      "seconds": 0.0010480670002834813
+    },
+    {
+      "evaluation": 5,
+      "stage": "initial",
+      "params": [
+        39.0,
+        44.0,
+        55.88
+      ],
+      "scaled": [
+        0.7555555555555555,
+        0.3,
+        0.2352000000000001
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.44937852328896416,
+      "seconds": 0.0010799850001603772
+    },
+    {
+      "evaluation": 6,
+      "stage": "initial",
+      "params": [
+        24.0,
+        76.0,
+        67.68
+      ],
+      "scaled": [
+        0.4222222222222222,
+        0.7,
+        0.7072000000000003
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.39698230728540906,
+      "seconds": 0.0011614069999268395
+    },
+    {
+      "evaluation": 7,
+      "stage": "initial",
+      "params": [
+        7.0,
+        25.0,
+        58.98
+      ],
+      "scaled": [
+        0.044444444444444446,
+        0.0625,
+        0.35919999999999985
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.1720988007807511,
+      "seconds": 0.001100085000416584
+    },
+    {
+      "evaluation": 8,
+      "stage": "initial",
+      "params": [
+        33.0,
+        95.0,
+        70.58
+      ],
+      "scaled": [
+        0.6222222222222222,
+        0.9375,
+        0.8231999999999999
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.43736547724452834,
+      "seconds": 0.0010160780002479441
+    },
+    {
+      "evaluation": 9,
+      "stage": "initial",
+      "params": [
+        36.0,
+        57.0,
+        57.68
+      ],
+      "scaled": [
+        0.6888888888888889,
+        0.4625,
+        0.3072
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.4941270377491495,
+      "seconds": 0.0011054930000682361
+    },
+    {
+      "evaluation": 10,
+      "stage": "initial",
+      "params": [
+        10.0,
+        63.0,
+        69.5
+      ],
+      "scaled": [
+        0.1111111111111111,
+        0.5375,
+        0.78
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.4243947098668773,
+      "seconds": 0.0014016889999766136
+    },
+    {
+      "evaluation": 11,
+      "stage": "initial",
+      "params": [
+        27.0,
+        37.0,
+        54.04
+      ],
+      "scaled": [
+        0.4888888888888889,
+        0.2125,
+        0.16159999999999997
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.41995907311049835,
+      "seconds": 0.0010952980001093238
+    },
+    {
+      "evaluation": 12,
+      "stage": "initial",
+      "params": [
+        42.0,
+        83.0,
+        65.67
+      ],
+      "scaled": [
+        0.8222222222222222,
+        0.7875,
+        0.6268
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.5027338287996813,
+      "seconds": 0.001133055000082095
+    },
+    {
+      "evaluation": 13,
+      "stage": "initial",
+      "params": [
+        21.0,
+        90.0,
+        62.12
+      ],
+      "scaled": [
+        0.35555555555555557,
+        0.875,
+        0.4847999999999999
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.45503409629423186,
+      "seconds": 0.0014154390000840067
+    },
+    {
+      "evaluation": 14,
+      "stage": "initial",
+      "params": [
+        15.0,
+        49.0,
+        64.35
+      ],
+      "scaled": [
+        0.2222222222222222,
+        0.3625,
+        0.5739999999999997
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.43615128121966,
+      "seconds": 0.0011672760001602
+    },
+    {
+      "evaluation": 15,
+      "stage": "initial",
+      "params": [
+        31.0,
+        71.0,
+        52.72
+      ],
+      "scaled": [
+        0.5777777777777777,
+        0.6375,
+        0.10879999999999995
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.5214297030566184,
+      "seconds": 0.0010241009999845119
+    },
+    {
+      "evaluation": 16,
+      "stage": "initial",
+      "params": [
+        33.0,
+        45.0,
+        69.89
+      ],
+      "scaled": [
+        0.6222222222222222,
+        0.3125,
+        0.7956
+      ],
+      "ei": null,
+      "status": "ok",
+      "value": 0.3545435351005854,
+      "seconds": 0.0010896590001721052
+    },
+    {
+      "evaluation": 17,
+      "stage": "search",
+      "params": [
+        49.0,
+        66.0,
+        50.35
+      ],
+      "scaled": [
+        0.9777777777777777,
+        0.575,
+        0.014000000000000058
+      ],
+      "ei": 0.0161309956120981,
+      "status": "ok",
+      "value": 0.4133311980691677,
+      "seconds": 0.0012392349999572616
+    },
+    {
+      "evaluation": 18,
+      "stage": "search",
+      "params": [
+        18.0,
+        57.0,
+        53.36
+      ],
+      "scaled": [
+        0.28888888888888886,
+        0.4625,
+        0.13439999999999996
+      ],
+      "ei": 0.019571241640155942,
+      "status": "ok",
+      "value": 0.25441312582491127,
+      "seconds": 0.0012497409998104558
+    },
+    {
+      "evaluation": 19,
+      "stage": "search",
+      "params": [
+        35.0,
+        88.0,
+        54.63
+      ],
+      "scaled": [
+        0.6666666666666666,
+        0.85,
+        0.18520000000000011
+      ],
+      "ei": 0.01693600291465014,
+      "status": "ok",
+      "value": 0.4624949979144024,
+      "seconds": 0.0013979730001665303
+    },
+    {
+      "evaluation": 20,
+      "stage": "search",
+      "params": [
+        34.0,
+        65.0,
+        50.68
+      ],
+      "scaled": [
+        0.6444444444444445,
+        0.5625,
+        0.027199999999999988
+      ],
+      "ei": 0.00842087088101551,
+      "status": "ok",
+      "value": 0.3910897760431104,
+      "seconds": 0.0016476590003549063
+    },
+    {
+      "evaluation": 21,
+      "stage": "search",
+      "params": [
+        15.0,
+        74.0,
+        55.07
+      ],
+      "scaled": [
+        0.2222222222222222,
+        0.675,
+        0.2028
+      ],
+      "ei": 0.014225424629611213,
+      "status": "ok",
+      "value": 0.4665708724699415,
+      "seconds": 0.0020791480001207674
+    },
+    {
+      "evaluation": 22,
+      "stage": "search",
+      "params": [
+        33.0,
+        57.0,
+        59.99
+      ],
+      "scaled": [
+        0.6222222222222222,
+        0.4625,
+        0.39960000000000007
+      ],
+      "ei": 0.011624444872570765,
+      "status": "ok",
+      "value": 0.5111583426952795,
+      "seconds": 0.0020975669999643287
+    },
+    {
+      "evaluation": 23,
+      "stage": "search",
+      "params": [
+        46.0,
+        50.0,
+        59.21
+      ],
+      "scaled": [
+        0.9111111111111111,
+        0.375,
+        0.36840000000000006
+      ],
+      "ei": 0.0077844195778354885,
+      "status": "ok",
+      "value": 0.41786050038028466,
+      "seconds": 0.002035463000083837
+    },
+    {
+      "evaluation": 24,
+      "stage": "search",
+      "params": [
+        35.0,
+        71.0,
+        52.85
+      ],
+      "scaled": [
+        0.6666666666666666,
+        0.6375,
+        0.11400000000000006
+      ],
+      "ei": 0.008894231478022341,
+      "status": "ok",
+      "value": 0.47878180249597496,
+      "seconds": 0.0012981029999536986
+    },
+    {
+      "evaluation": 25,
+      "stage": "search",
+      "params": [
+        24.0,
+        72.0,
+        54.4
+      ],
+      "scaled": [
+        0.4222222222222222,
+        0.65,
+        0.17599999999999993
+      ],
+      "ei": 0.013231357940570575,
+      "status": "ok",
+      "value": 0.41640771317975583,
+      "seconds": 0.0013104320000820735
+    },
+    {
+      "evaluation": 26,
+      "stage": "search",
+      "params": [
+        32.0,
+        93.0,
+        57.95
+      ],
+      "scaled": [
+        0.6,
+        0.9125,
+        0.3180000000000001
+      ],
+      "ei": 0.010716020415857027,
+      "status": "ok",
+      "value": 0.45108233111139784,
+      "seconds": 0.0014528260003316973
+    },
+    {
+      "evaluation": 27,
+      "stage": "search",
+      "params": [
+        36.0,
+        83.0,
+        51.92
+      ],
+      "scaled": [
+        0.6888888888888889,
+        0.7875,
+        0.07680000000000006
+      ],
+      "ei": 0.006262562183955987,
+      "status": "ok",
+      "value": 0.35077625375207105,
+      "seconds": 0.0011467859999356733
+    },
+    {
+      "evaluation": 28,
+      "stage": "search",
+      "params": [
+        36.0,
+        55.0,
+        60.31
+      ],
+      "scaled": [
+        0.6888888888888889,
+        0.4375,
+        0.4124000000000001
+      ],
+      "ei": 0.005577234972364672,
+      "status": "ok",
+      "value": 0.5117316162593607,
+      "seconds": 0.0012968519999958517
+    },
+    {
+      "evaluation": 29,
+      "stage": "search",
+      "params": [
+        36.0,
+        57.0,
+        63.34
+      ],
+      "scaled": [
+        0.6888888888888889,
+        0.4625,
+        0.5336000000000002
+      ],
+      "ei": 0.00768595450846876,
+      "status": "ok",
+      "value": 0.45310002808943245,
+      "seconds": 0.0013610579999294714
+    },
+    {
+      "evaluation": 30,
+      "stage": "search",
+      "params": [
+        38.0,
+        85.0,
+        62.39
+      ],
+      "scaled": [
+        0.7333333333333333,
+        0.8125,
+        0.49560000000000004
+      ],
+      "ei": 0.006059402640291301,
+      "status": "ok",
+      "value": 0.41601788268418743,
+      "seconds": 0.0014492010000139999
+    },
+    {
+      "evaluation": 31,
+      "stage": "search",
+      "params": [
+        41.0,
+        81.0,
+        68.13
+      ],
+      "scaled": [
+        0.8,
+        0.7625,
+        0.7251999999999998
+      ],
+      "ei": 0.00567407422379195,
+      "status": "ok",
+      "value": 0.5439874014747069,
+      "seconds": 0.002000599999973929
+    },
+    {
+      "evaluation": 32,
+      "stage": "search",
+      "params": [
+        41.0,
+        67.0,
+        66.02
+      ],
+      "scaled": [
+        0.8,
+        0.5875,
+        0.6407999999999998
+      ],
+      "ei": 0.007292249419418346,
+      "status": "ok",
+      "value": 0.5214642709006776,
+      "seconds": 0.0012906719998682092
+    },
+    {
+      "evaluation": 33,
+      "stage": "search",
+      "params": [
+        44.0,
+        78.0,
+        70.78
+      ],
+      "scaled": [
+        0.8666666666666667,
+        0.725,
+        0.8312
+      ],
+      "ei": 0.007858100155807577,
+      "status": "ok",
+      "value": 0.5584510067006359,
+      "seconds": 0.001250932999937504
+    },
+    {
+      "evaluation": 34,
+      "stage": "search",
+      "params": [
+        40.0,
+        79.0,
+        72.69
+      ],
+      "scaled": [
+        0.7777777777777778,
+        0.7375,
+        0.9076
+      ],
+      "ei": 0.008009728226479003,
+      "status": "ok",
+      "value": 0.4604620212551384,
+      "seconds": 0.001213294999615755
+    },
+    {
+      "evaluation": 35,
+      "stage": "search",
+      "params": [
+        43.0,
+        80.0,
+        70.58
+      ],
+      "scaled": [
+        0.8444444444444444,
+        0.75,
+        0.8231999999999999
+      ],
+      "ei": 0.009352229026236841,
+      "status": "ok",
+      "value": 0.5507078358908647,
+      "seconds": 0.0012091389999113744
+    },
+    {
+      "evaluation": 36,
+      "stage": "search",
+      "params": [
+        47.0,
+        80.0,
+        69.76
+      ],
+      "scaled": [
+        0.9333333333333333,
+        0.75,
+        0.7904000000000002
+      ],
+      "ei": 0.014558451927165381,
+      "status": "ok",
+      "value": 0.5194371115707651,
+      "seconds": 0.0014367019998644537
+    },
+    {
+      "evaluation": 37,
+      "stage": "search",
+      "params": [
+        46.0,
+        63.0,
+        71.23
+      ],
+      "scaled": [
+        0.9111111111111111,
+        0.5375,
+        0.8492000000000002
+      ],
+      "ei": 0.007339248501649855,
+      "status": "ok",
+      "value": 0.5486984393259123,
+      "seconds": 0.0019424619999881543
+    },
+    {
+      "evaluation": 38,
+      "stage": "search",
+      "params": [
+        45.0,
+        50.0,
+        70.36
+      ],
+      "scaled": [
+        0.8888888888888888,
+        0.375,
+        0.8144
+      ],
+      "ei": 0.005818906664267478,
+      "status": "ok",
+      "value": 0.4882692806982131,
+      "seconds": 0.0016713639997760765
+    },
+    {
+      "evaluation": 39,
+      "stage": "search",
+      "params": [
+        44.0,
+        71.0,
+        70.21
+      ],
+      "scaled": [
+        0.8666666666666667,
+        0.6375,
+        0.8083999999999998
+      ],
+      "ei": 0.008940394242932102,
+      "status": "ok",
+      "value": 0.5535866979023937,
+      "seconds": 0.0012136760001340008
+    },
+    {
+      "evaluation": 40,
+      "stage": "search",
+      "params": [
+        49.0,
+        76.0,
+        73.6
+      ],
+      "scaled": [
+        0.9777777777777777,
+        0.7,
+        0.9439999999999997
+      ],
+      "ei": 0.008376094260729283,
+      "status": "ok",
+      "value": 0.5068576257318044,
+      "seconds": 0.0013906429999224201
+    },
+    {
+      "evaluation": 41,
+      "stage": "search",
+      "params": [
+        13.0,
+        99.0,
+        57.77
+      ],
+      "scaled": [
+        0.17777777777777778,
+        0.9875,
+        0.31080000000000013
+      ],
+      "ei": 0.00917432435576787,
+      "status": "ok",
+      "value": 0.284038624468912,
+      "seconds": 0.0013694009999198897
+    },
+    {
+      "evaluation": 42,
+      "stage": "search",
+      "params": [
+        32.0,
+        75.0,
+        54.78
+      ],
+      "scaled": [
+        0.6,
+        0.6875,
+        0.19120000000000004
+      ],
+      "ei": 0.007183697892411275,
+      "status": "ok",
+      "value": 0.4670860453529659,
+      "seconds": 0.0012447130002328777
+    },
+    {
+      "evaluation": 43,
+      "stage": "search",
+      "params": [
+        44.0,
+        96.0,
+        69.07
+      ],
+      "scaled": [
+        0.8666666666666667,
+        0.95,
+        0.7627999999999997
+      ],
+      "ei": 0.006189505359569565,
+      "status": "ok",
+      "value": 0.5727867261990842,
+      "seconds": 0.001168327999948815
+    },
+    {
+      "evaluation": 44,
+      "stage": "search",
+      "params": [
+        47.0,
+        67.0,
+        67.15
+      ],
+      "scaled": [
+        0.9333333333333333,
+        0.5875,
+        0.6860000000000003
+      ],
+      "ei": 0.004012528333351263,
+      "status": "ok",
+      "value": 0.5379434240199984,
+      "seconds": 0.001337662999958411
+    },
+    {
+      "evaluation": 45,
+      "stage": "search",
+      "params": [
+        48.0,
+        99.0,
+        72.27
+      ],
+      "scaled": [
+        0.9555555555555556,
+        0.9875,
+        0.8907999999999998
+      ],
+      "ei": 0.006384757723750729,
+      "status": "ok",
+      "value": 0.5721003297151352,
+      "seconds": 0.0012239620000400464
+    },
+    {
+      "evaluation": 46,
+      "stage": "search",
+      "params": [
+        47.0,
+        98.0,
+        70.98
+      ],
+      "scaled": [
+        0.9333333333333333,
+        0.975,
+        0.8392000000000002
+      ],
+      "ei": 0.009473976041048136,
+      "status": "ok",
+      "value": 0.5916323111707867,
+      "seconds": 0.0013122149998707755
+    },
+    {
+      "evaluation": 47,
+      "stage": "search",
+      "params": [
+        45.0,
+        98.0,
+        70.19
+      ],
+      "scaled": [
+        0.8888888888888888,
+        0.975,
+        0.8075999999999999
+      ],
+      "ei": 0.002395809960870448,
+      "status": "ok",
+      "value": 0.5742064355377807,
+      "seconds": 0.0013743179997618427
+    },
+    {
+      "evaluation": 48,
+      "stage": "search",
+      "params": [
+        48.0,
+        98.0,
+        66.52
+      ],
+      "scaled": [
+        0.9555555555555556,
+        0.975,
+        0.6607999999999998
+      ],
+      "ei": 0.0102386358268898,
+      "status": "ok",
+      "value": 0.5836116931444276,
+      "seconds": 0.0012312730000303418
+    }
+  ],
+  "summary": {
+    "proposals": 16401,
+    "invalid": 2141,
+    "duplicates": 0,
+    "pool_duplicates": 0,
+    "attempted": 48,
+    "unique": 48,
+    "successful": 48,
+    "failed": 0,
+    "fallback": 0,
+    "local_failures": 0,
+    "model_seconds": 1.1021709829992687,
+    "acquisition_seconds": 0.6478152679997038,
+    "objective_seconds": 0.06433679500105427,
+    "elapsed_seconds": 1.8162627290003002
+  },
+  "warnings": [
+    {
+      "stage": "gp",
+      "evaluation": 16,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified upper bound 20.0. Increasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 20,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified upper bound 20.0. Increasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 21,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified upper bound 20.0. Increasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 22,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified upper bound 20.0. Increasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 25,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified lower bound 0.03. Decreasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 26,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 2 of parameter k2__length_scale is close to the specified upper bound 20.0. Increasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 27,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 1 of parameter k2__length_scale is close to the specified lower bound 0.03. Decreasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 31,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified lower bound 0.03. Decreasing the bound and calling fit again may find a better value."
+    },
+    {
+      "stage": "gp",
+      "evaluation": 34,
+      "category": "ConvergenceWarning",
+      "message": "The optimal value found for dimension 0 of parameter k2__length_scale is close to the specified lower bound 0.03. Decreasing the bound and calling fit again may find a better value."
+    }
+  ],
+  "models": [
+    {
+      "evaluation": 16,
+      "seed": 1390489920,
+      "kernel": "1.27**2 * Matern(length_scale=[20, 0.159, 0.667], nu=2.5)",
+      "log_theta": [
+        0.47074262773640607,
+        2.995732273553991,
+        -1.8416928745285004,
+        -0.4054018410331436
+      ]
+    },
+    {
+      "evaluation": 17,
+      "seed": 1321454991,
+      "kernel": "1.22**2 * Matern(length_scale=[0.608, 0.239, 0.524], nu=2.5)",
+      "log_theta": [
+        0.4049077798213594,
+        -0.4978858358028108,
+        -1.4301013437511267,
+        -0.6455402756793871
+      ]
+    },
+    {
+      "evaluation": 18,
+      "seed": 1165067532,
+      "kernel": "1.07**2 * Matern(length_scale=[0.173, 0.543, 0.289], nu=2.5)",
+      "log_theta": [
+        0.1360283552173466,
+        -1.7569057229778682,
+        -0.6112658232993051,
+        -1.2410654108812438
+      ]
+    },
+    {
+      "evaluation": 19,
+      "seed": 350899731,
+      "kernel": "1.04**2 * Matern(length_scale=[0.156, 0.476, 0.267], nu=2.5)",
+      "log_theta": [
+        0.07212320812376308,
+        -1.8553993101708566,
+        -0.7424167782022161,
+        -1.3188323593099711
+      ]
+    },
+    {
+      "evaluation": 20,
+      "seed": 1036064712,
+      "kernel": "1.08**2 * Matern(length_scale=[20, 0.099, 0.141], nu=2.5)",
+      "log_theta": [
+        0.14924149120659513,
+        2.995732273553991,
+        -2.312715294938243,
+        -1.9579795331368384
+      ]
+    },
+    {
+      "evaluation": 21,
+      "seed": 1512319651,
+      "kernel": "1.06**2 * Matern(length_scale=[20, 0.0939, 0.136], nu=2.5)",
+      "log_theta": [
+        0.11668370273090864,
+        2.995732273553991,
+        -2.365044909238563,
+        -1.9933462416264403
+      ]
+    },
+    {
+      "evaluation": 22,
+      "seed": 2057164416,
+      "kernel": "1.05**2 * Matern(length_scale=[20, 0.0971, 0.15], nu=2.5)",
+      "log_theta": [
+        0.0988504159516626,
+        2.995732273553991,
+        -2.332239026980176,
+        -1.897405527632904
+      ]
+    },
+    {
+      "evaluation": 23,
+      "seed": 972898886,
+      "kernel": "1.02**2 * Matern(length_scale=[0.161, 0.0354, 0.901], nu=2.5)",
+      "log_theta": [
+        0.031466116111263216,
+        -1.8282433369924607,
+        -3.3405450408517856,
+        -0.10461415483171602
+      ]
+    },
+    {
+      "evaluation": 24,
+      "seed": 529744295,
+      "kernel": "1.04**2 * Matern(length_scale=[0.3, 0.0893, 0.252], nu=2.5)",
+      "log_theta": [
+        0.07312937222402623,
+        -1.2046234131090379,
+        -2.4155290795408164,
+        -1.3766246257582102
+      ]
+    },
+    {
+      "evaluation": 25,
+      "seed": 351216141,
+      "kernel": "1.03**2 * Matern(length_scale=[0.03, 0.65, 0.204], nu=2.5)",
+      "log_theta": [
+        0.052529772023002394,
+        -3.506557897319982,
+        -0.43078117413234657,
+        -1.5899296669434502
+      ]
+    },
+    {
+      "evaluation": 26,
+      "seed": 84089835,
+      "kernel": "1.03**2 * Matern(length_scale=[0.134, 0.0443, 20], nu=2.5)",
+      "log_theta": [
+        0.05239257005957743,
+        -2.0066930876711924,
+        -3.1160034682698994,
+        2.995732273553991
+      ]
+    },
+    {
+      "evaluation": 27,
+      "seed": 399255098,
+      "kernel": "0.987**2 * Matern(length_scale=[0.131, 0.03, 0.255], nu=2.5)",
+      "log_theta": [
+        -0.026032218367862188,
+        -2.0291679690313886,
+        -3.506557897319982,
+        -1.3646944946276816
+      ]
+    },
+    {
+      "evaluation": 28,
+      "seed": 1316218905,
+      "kernel": "0.989**2 * Matern(length_scale=[0.145, 0.0528, 0.219], nu=2.5)",
+      "log_theta": [
+        -0.021514643398866055,
+        -1.9276242816298002,
+        -2.94117697359075,
+        -1.5193040788735088
+      ]
+    },
+    {
+      "evaluation": 29,
+      "seed": 1747736972,
+      "kernel": "0.991**2 * Matern(length_scale=[0.149, 0.057, 0.176], nu=2.5)",
+      "log_theta": [
+        -0.01738174687249866,
+        -1.9060509924139601,
+        -2.8646712467821684,
+        -1.7384234076262457
+      ]
+    },
+    {
+      "evaluation": 30,
+      "seed": 629838022,
+      "kernel": "0.988**2 * Matern(length_scale=[0.141, 0.0506, 0.163], nu=2.5)",
+      "log_theta": [
+        -0.024890246133838907,
+        -1.9612944987466565,
+        -2.9843788210966564,
+        -1.8117128804063787
+      ]
+    },
+    {
+      "evaluation": 31,
+      "seed": 1763483859,
+      "kernel": "1.05**2 * Matern(length_scale=[0.03, 0.47, 0.206], nu=2.5)",
+      "log_theta": [
+        0.09513815338951158,
+        -3.506557897319982,
+        -0.7544143330070282,
+        -1.5803791702081
+      ]
+    },
+    {
+      "evaluation": 32,
+      "seed": 1220698279,
+      "kernel": "1.01**2 * Matern(length_scale=[0.149, 0.0609, 0.222], nu=2.5)",
+      "log_theta": [
+        0.021512292234854194,
+        -1.9065822256041631,
+        -2.797975065801048,
+        -1.5059470923227891
+      ]
+    },
+    {
+      "evaluation": 33,
+      "seed": 208223464,
+      "kernel": "1.04**2 * Matern(length_scale=[0.138, 0.0559, 0.505], nu=2.5)",
+      "log_theta": [
+        0.07582108346153932,
+        -1.9799528169076999,
+        -2.883669489884854,
+        -0.6838946877998985
+      ]
+    },
+    {
+      "evaluation": 34,
+      "seed": 140454074,
+      "kernel": "1.05**2 * Matern(length_scale=[0.03, 0.606, 0.227], nu=2.5)",
+      "log_theta": [
+        0.10277236095874004,
+        -3.506557897319982,
+        -0.5007792015153598,
+        -1.4809991337092376
+      ]
+    },
+    {
+      "evaluation": 35,
+      "seed": 365492815,
+      "kernel": "1.12**2 * Matern(length_scale=[0.171, 0.262, 0.164], nu=2.5)",
+      "log_theta": [
+        0.21814962618108447,
+        -1.7648847030628005,
+        -1.3406181131458057,
+        -1.807394466976888
+      ]
+    },
+    {
+      "evaluation": 36,
+      "seed": 1842690343,
+      "kernel": "1.08**2 * Matern(length_scale=[0.156, 0.238, 0.16], nu=2.5)",
+      "log_theta": [
+        0.15654673441377584,
+        -1.8572059167614272,
+        -1.4337912236791133,
+        -1.8333384688139114
+      ]
+    },
+    {
+      "evaluation": 37,
+      "seed": 218616778,
+      "kernel": "1.01**2 * Matern(length_scale=[0.125, 0.982, 0.0588], nu=2.5)",
+      "log_theta": [
+        0.025663293098522687,
+        -2.082386824547289,
+        -0.01866437366016475,
+        -2.8327944368007762
+      ]
+    },
+    {
+      "evaluation": 38,
+      "seed": 1075389013,
+      "kernel": "1.13**2 * Matern(length_scale=[0.168, 0.318, 0.165], nu=2.5)",
+      "log_theta": [
+        0.2431413641275047,
+        -1.7862366591802994,
+        -1.1461721616567373,
+        -1.8015540674369315
+      ]
+    },
+    {
+      "evaluation": 39,
+      "seed": 1505511335,
+      "kernel": "1.15**2 * Matern(length_scale=[0.171, 0.381, 0.165], nu=2.5)",
+      "log_theta": [
+        0.2867532285986467,
+        -1.766691519632712,
+        -0.965939249381986,
+        -1.8023300046132165
+      ]
+    },
+    {
+      "evaluation": 40,
+      "seed": 570578523,
+      "kernel": "1.16**2 * Matern(length_scale=[0.173, 0.378, 0.167], nu=2.5)",
+      "log_theta": [
+        0.2884964200751557,
+        -1.7550782154025624,
+        -0.9739954143009548,
+        -1.788416638055619
+      ]
+    },
+    {
+      "evaluation": 41,
+      "seed": 1778315953,
+      "kernel": "1.08**2 * Matern(length_scale=[0.163, 0.224, 0.187], nu=2.5)",
+      "log_theta": [
+        0.1580990813576871,
+        -1.8133789440850467,
+        -1.4961547595922644,
+        -1.678702283037685
+      ]
+    },
+    {
+      "evaluation": 42,
+      "seed": 1080178004,
+      "kernel": "1.02**2 * Matern(length_scale=[0.143, 0.61, 0.0671], nu=2.5)",
+      "log_theta": [
+        0.03602752278774217,
+        -1.9448763820583685,
+        -0.49378392975636654,
+        -2.7010181769059867
+      ]
+    },
+    {
+      "evaluation": 43,
+      "seed": 323862548,
+      "kernel": "1.02**2 * Matern(length_scale=[0.137, 0.73, 0.0688], nu=2.5)",
+      "log_theta": [
+        0.03706492947852669,
+        -1.9854308444107596,
+        -0.3148930208996116,
+        -2.6766670093474048
+      ]
+    },
+    {
+      "evaluation": 44,
+      "seed": 1651840947,
+      "kernel": "1.02**2 * Matern(length_scale=[0.142, 0.724, 0.0685], nu=2.5)",
+      "log_theta": [
+        0.03394349568456163,
+        -1.9536832676552134,
+        -0.322520957721105,
+        -2.681270840676189
+      ]
+    },
+    {
+      "evaluation": 45,
+      "seed": 1969087441,
+      "kernel": "1.02**2 * Matern(length_scale=[0.142, 0.807, 0.0704], nu=2.5)",
+      "log_theta": [
+        0.04028472970085816,
+        -1.9554000537336071,
+        -0.21403767357180806,
+        -2.652945581586769
+      ]
+    },
+    {
+      "evaluation": 46,
+      "seed": 1727073247,
+      "kernel": "1.02**2 * Matern(length_scale=[0.144, 0.89, 0.0721], nu=2.5)",
+      "log_theta": [
+        0.038167003722056295,
+        -1.9403275515705765,
+        -0.1160699117078047,
+        -2.629694933331411
+      ]
+    },
+    {
+      "evaluation": 47,
+      "seed": 140469330,
+      "kernel": "1.06**2 * Matern(length_scale=[0.191, 0.127, 0.249], nu=2.5)",
+      "log_theta": [
+        0.10745365192215654,
+        -1.6567702602305303,
+        -2.0597688865413035,
+        -1.3884014823099606
+      ]
+    }
+  ]
+}

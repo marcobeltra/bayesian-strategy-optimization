@@ -1,0 +1,18 @@
+table,source_files,transformation,script
+B02_paired.csv,research/evidence/B02/paired.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B02_summary.csv,research/evidence/B02/summary.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03R_cost_summary.csv,research/evidence/B03R/cost_summary.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03R_generalization.csv,research/evidence/B03R/generalization.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03R_paired.csv,research/evidence/B03R/paired.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03R_summary.csv,research/evidence/B03R/summary.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03S_group_metrics.csv,research/evidence/B03S/group_metrics.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03S_paired_summary.csv,research/evidence/B03S/paired_summary.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+B03S_summary.csv,research/evidence/B03S/summary.csv,copy of independently checked aggregate,final_evidence/build_final_evidence.py
+compute_summary.csv,research/evidence/B02/runs.csv; research/evidence/B03R/runs.csv; research/evidence/B03S/runs.csv,median and quartiles within study/arm/method,final_evidence/build_final_evidence.py
+exposure_group_metrics.csv,diagnostics/group_metrics.csv,copy of independently replayed diagnostic,final_evidence/build_final_evidence.py
+exposure_paired_summary.csv,diagnostics/paired_summary.csv,copy of independently replayed diagnostic,final_evidence/build_final_evidence.py
+exposure_summary.csv,diagnostics/summary.csv,copy of independently replayed diagnostic,final_evidence/build_final_evidence.py
+main_generalization_summary.csv,research/evidence/B03R/generalization.csv,"per-path OOS minus IS, then descriptive aggregation",final_evidence/build_final_evidence.py
+main_paired_holdout.csv,diagnostics/group_metrics.csv,independent-unit median/IQR or paired differences,final_evidence/build_final_evidence.py
+main_paired_summary.csv,diagnostics/group_metrics.csv,independent-unit median/IQR or paired differences,final_evidence/build_final_evidence.py
+risk_summary_long.csv,diagnostics/group_metrics.csv,independent-unit median/IQR or paired differences,final_evidence/build_final_evidence.py

@@ -1,0 +1,15 @@
+figure,experiment,script,source_files,report_section,interpretation
+gp_ei_illustration,B02,research/scripts/benchmark_figures.py,research/evidence/B02/gp_ei_illustration.csv; research/evidence/B02/gp_ei_illustration.json,4–5,Independent pedagogical function; latent posterior mean ±1.96 SD.
+branin_search_geometry,B02,research/scripts/benchmark_figures.py,research/evidence/B02/evaluations.csv,7,Predesignated seed 21001; actual search coordinates.
+branin_convergence,B02,research/scripts/benchmark_figures.py,research/evidence/B02/evaluations.csv; research/evidence/B02/runs.csv,8,"All ten paired runs, IQR descriptive."
+financial_design,B03R,research/scripts/financial_figures.py,research/evidence/B03R/run_metadata.json; research/src/bayes_strategy/synthetic.py; research/src/bayes_strategy/strategy.py; research/protocols/B03R_predeclared.json,9,Predesignated seed 42001; synthetic generator.
+financial_mechanics,B03R,research/scripts/financial_figures.py,research/evidence/B03R/run_metadata.json; research/src/bayes_strategy/synthetic.py; research/src/bayes_strategy/strategy.py; research/protocols/B03R_predeclared.json,10,"Fixed strategy on first 160 training days, not selected for outcome."
+financial_convergence,B03R,research/scripts/financial_figures.py,research/evidence/B03R/evaluations.csv; research/evidence/B03R/paired.csv,11,All ten paths; training and holdout paired differences.
+financial_generalization,B03R,research/scripts/financial_figures.py,research/evidence/B03R/generalization.csv,12,All ten paired train/holdout paths.
+financial_equity,B03R,research/scripts/financial_figures.py,research/evidence/B03R/daily.csv.gz,13,Predesignated seed 42001; actual net equity and drawdown.
+financial_robustness,B03R,research/scripts/financial_figures.py,research/evidence/B03R/cost_summary.csv; research/evidence/B03R/metrics.csv,14/support,Frozen parameters under alternative cost scenarios.
+robust_holdout,B03S,research/scripts/robust_figures.py,research/evidence/B03S/group_metrics.csv,14,All three training arms; ten independent group means each.
+robust_paired,B03S,research/scripts/robust_figures.py,research/evidence/B03S/paired.csv,14/support,"All ten group differences, not differences of marginal medians."
+financial_paired_holdout,B03R,final_evidence/build_final_evidence.py,diagnostics/group_metrics.csv; diagnostics/paired_summary.csv,12–13,Post-hoc descriptive paired analysis; all ten paths.
+financial_risk_exposure,B03R,final_evidence/build_final_evidence.py,diagnostics/group_metrics.csv; diagnostics/path_metrics.csv,13,Exact 50% passive benchmark; Main study only; all 10 paths.
+computational_tradeoffs,B02/B03R/B03S,final_evidence/build_final_evidence.py,research/evidence/B02/runs.csv; research/evidence/B03R/runs.csv; research/evidence/B03S/runs.csv,8/14,Wall-clock vs evaluation efficiency; no universal break-even claim.

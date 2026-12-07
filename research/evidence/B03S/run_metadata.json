@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "ef927b5dc995d02dfe9772608de18693c9f70714852dbe9bdb02d033715b0910",
+  "selection_sha256": "20b7acd4193cd4b451166a1292e05068d87d30a3c138a0d60063b470b3c09181",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "workers": 4,
+  "elapsed_seconds": 25.54940385200007,
+  "search_runs": 90,
+  "objective_evaluations": 4320,
+  "underlying_training_backtests": 10080,
+  "holdout_backtests": 360,
+  "daily_rows": 180000,
+  "reference_training_replays": 210,
+  "max_parity_error": 6.661338147750939e-16
+}

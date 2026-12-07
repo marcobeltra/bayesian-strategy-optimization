@@ -1,0 +1,3305 @@
+{
+  "protocol_sha256": "ef927b5dc995d02dfe9772608de18693c9f70714852dbe9bdb02d033715b0910",
+  "selected": [
+    {
+      "group": 1,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        50.0,
+        66.0,
+        55.0
+      ],
+      "train_objective": 0.7838093962918157,
+      "training_seeds": [
+        43001
+      ],
+      "training_reference": [
+        0.7838093962918151
+      ],
+      "max_parity_error": 5.551115123125783e-16,
+      "selected_evaluation": 33,
+      "warning_count": 11,
+      "proposals": 16401,
+      "invalid": 2110,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.405890516000909,
+      "acquisition_seconds": 0.7787022889988293,
+      "objective_seconds": 0.02694834099838772,
+      "elapsed_seconds": 2.2137221960001625
+    },
+    {
+      "group": 1,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        49.0,
+        62.0,
+        51.59
+      ],
+      "train_objective": 0.7909819576573924,
+      "training_seeds": [
+        43001
+      ],
+      "training_reference": [
+        0.7909819576573919
+      ],
+      "max_parity_error": 5.551115123125783e-16,
+      "selected_evaluation": 40,
+      "warning_count": 0,
+      "proposals": 58,
+      "invalid": 10,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.028734238999732042,
+      "elapsed_seconds": 0.03318712600002982
+    },
+    {
+      "group": 1,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        47.0,
+        66.0,
+        55.88
+      ],
+      "train_objective": 0.6775550168301364,
+      "training_seeds": [
+        43001
+      ],
+      "training_reference": [
+        0.677555016830136
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 19,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.02665094299982229,
+      "elapsed_seconds": 0.030426863999764464
+    },
+    {
+      "group": 1,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        34.0,
+        59.0,
+        69.67
+      ],
+      "train_objective": 0.29018455959124606,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.5332926901396869,
+        0.07401790149446597,
+        0.2632430871395854
+      ],
+      "max_parity_error": 4.579669976578771e-16,
+      "selected_evaluation": 17,
+      "warning_count": 23,
+      "proposals": 16401,
+      "invalid": 2110,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2704971799994382,
+      "acquisition_seconds": 0.746772808001424,
+      "objective_seconds": 0.06648540900005173,
+      "elapsed_seconds": 2.0856391520001125
+    },
+    {
+      "group": 1,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        37.0,
+        60.0,
+        69.23
+      ],
+      "train_objective": 0.26247894329191274,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.5496649981320003,
+        0.15641128257191778,
+        0.08136054917181963
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 1,
+      "warning_count": 0,
+      "proposals": 58,
+      "invalid": 10,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05428920900249068,
+      "elapsed_seconds": 0.05667615099991963
+    },
+    {
+      "group": 1,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        9.0,
+        52.0,
+        50.93
+      ],
+      "train_objective": 0.2710840310386288,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.5203688770333131,
+        -0.6809825652513908,
+        0.9738657813339642
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 48,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05428168000207734,
+      "elapsed_seconds": 0.05652532299973245
+    },
+    {
+      "group": 1,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        35.0,
+        61.0,
+        63.31
+      ],
+      "train_objective": 0.2746344291922348,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.4546976784892129,
+        -0.0907315628517599,
+        0.45993717193925143
+      ],
+      "max_parity_error": 1.249000902703301e-16,
+      "selected_evaluation": 19,
+      "warning_count": 29,
+      "proposals": 16401,
+      "invalid": 2110,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2172603549988708,
+      "acquisition_seconds": 0.6641041710017817,
+      "objective_seconds": 0.1165524190000724,
+      "elapsed_seconds": 2.0004873859998042
+    },
+    {
+      "group": 1,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        37.0,
+        60.0,
+        69.23
+      ],
+      "train_objective": 0.24469432982686642,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.4207365453795902,
+        -0.07074422712182002,
+        0.38409067122282914
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 1,
+      "warning_count": 0,
+      "proposals": 58,
+      "invalid": 10,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.09298827000111487,
+      "elapsed_seconds": 0.09580317500012825
+    },
+    {
+      "group": 1,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        37.0,
+        60.0,
+        69.23
+      ],
+      "train_objective": 0.24469432982686642,
+      "training_seeds": [
+        43001,
+        43002,
+        43003
+      ],
+      "training_reference": [
+        0.4207365453795902,
+        -0.07074422712182002,
+        0.38409067122282914
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 1,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08933483700229772,
+      "elapsed_seconds": 0.09167278999984774
+    },
+    {
+      "group": 2,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        7.0,
+        38.0,
+        54.86
+      ],
+      "train_objective": 0.9519652403477901,
+      "training_seeds": [
+        43004
+      ],
+      "training_reference": [
+        0.9519652403477901
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 39,
+      "warning_count": 24,
+      "proposals": 16403,
+      "invalid": 2063,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9625766260005548,
+      "acquisition_seconds": 0.5790629639996041,
+      "objective_seconds": 0.023960535000696837,
+      "elapsed_seconds": 1.5677144720002616
+    },
+    {
+      "group": 2,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        10.0,
+        35.0,
+        56.23
+      ],
+      "train_objective": 0.9411238493233842,
+      "training_seeds": [
+        43004
+      ],
+      "training_reference": [
+        0.9411238493233842
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 11,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01859884699979375,
+      "elapsed_seconds": 0.021021080000082293
+    },
+    {
+      "group": 2,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        12.0,
+        40.0,
+        51.38
+      ],
+      "train_objective": 0.9905950378634014,
+      "training_seeds": [
+        43004
+      ],
+      "training_reference": [
+        0.9905950378634014
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 48,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.021561930998359458,
+      "elapsed_seconds": 0.024219582999648992
+    },
+    {
+      "group": 2,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        10.0,
+        35.0,
+        56.23
+      ],
+      "train_objective": 0.9326603644117838,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.9411238493233842,
+        1.0518500618199287,
+        0.8050071820920386
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 11,
+      "warning_count": 19,
+      "proposals": 16403,
+      "invalid": 2063,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.204459794998911,
+      "acquisition_seconds": 0.7512687029980043,
+      "objective_seconds": 0.06887764800194418,
+      "elapsed_seconds": 2.0269257960003415
+    },
+    {
+      "group": 2,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        10.0,
+        35.0,
+        56.23
+      ],
+      "train_objective": 0.9326603644117838,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.9411238493233842,
+        1.0518500618199287,
+        0.8050071820920386
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 11,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.059372117000293656,
+      "elapsed_seconds": 0.061933741999837366
+    },
+    {
+      "group": 2,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        14.0,
+        38.0,
+        61.4
+      ],
+      "train_objective": 0.9496159223451146,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.8594280694633046,
+        1.149445459828407,
+        0.8399742377436326
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 33,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.07234723600322468,
+      "elapsed_seconds": 0.07558120199973928
+    },
+    {
+      "group": 2,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        34.0,
+        61.0,
+        52.73
+      ],
+      "train_objective": 0.6192000074024311,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.7707482299839657,
+        0.7037214381222282,
+        0.3831303541010993
+      ],
+      "max_parity_error": 1.6653345369377348e-16,
+      "selected_evaluation": 18,
+      "warning_count": 41,
+      "proposals": 16403,
+      "invalid": 2063,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.1859635199994045,
+      "acquisition_seconds": 0.6753692260003845,
+      "objective_seconds": 0.10380767599917817,
+      "elapsed_seconds": 1.9673800479999954
+    },
+    {
+      "group": 2,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        24.0,
+        57.0,
+        52.76
+      ],
+      "train_objective": 0.5903973758494258,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.6584578139677646,
+        0.6962240917636355,
+        0.41651022181687763
+      ],
+      "max_parity_error": 2.7755575615628914e-16,
+      "selected_evaluation": 15,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08204595400047765,
+      "elapsed_seconds": 0.08433372700028485
+    },
+    {
+      "group": 2,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        15.0,
+        76.0,
+        53.73
+      ],
+      "train_objective": 0.5929035315298735,
+      "training_seeds": [
+        43004,
+        43005,
+        43006
+      ],
+      "training_reference": [
+        0.7779268043363057,
+        0.624515457627198,
+        0.37626833262611686
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 24,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.09915618200102472,
+      "elapsed_seconds": 0.10199789599982978
+    },
+    {
+      "group": 3,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        49.0,
+        83.0,
+        65.21
+      ],
+      "train_objective": 0.3015059711559738,
+      "training_seeds": [
+        43007
+      ],
+      "training_reference": [
+        0.3015059711559738
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 27,
+      "warning_count": 0,
+      "proposals": 16403,
+      "invalid": 2124,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.5289084830010324,
+      "acquisition_seconds": 0.7808587180006725,
+      "objective_seconds": 0.02679807899903608,
+      "elapsed_seconds": 2.3388676240001587
+    },
+    {
+      "group": 3,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        49.0,
+        95.0,
+        73.59
+      ],
+      "train_objective": 0.20198461343144591,
+      "training_seeds": [
+        43007
+      ],
+      "training_reference": [
+        0.20198461343144591
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 9,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.02169177700079672,
+      "elapsed_seconds": 0.02484199999980774
+    },
+    {
+      "group": 3,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        44.0,
+        50.0,
+        73.38
+      ],
+      "train_objective": 0.22475214997821322,
+      "training_seeds": [
+        43007
+      ],
+      "training_reference": [
+        0.22475214997821322
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 26,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01839728500408455,
+      "elapsed_seconds": 0.0205987549998099
+    },
+    {
+      "group": 3,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        43.0,
+        51.0,
+        74.27
+      ],
+      "train_objective": 0.2813076699488551,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        0.22509407842556073,
+        0.40056241566779033,
+        0.2182665157532139
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 41,
+      "warning_count": 4,
+      "proposals": 16403,
+      "invalid": 2124,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.1121863090006627,
+      "acquisition_seconds": 0.6752657070010173,
+      "objective_seconds": 0.07441972200103919,
+      "elapsed_seconds": 1.8643246109995744
+    },
+    {
+      "group": 3,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        43.0,
+        50.0,
+        70.54
+      ],
+      "train_objective": 0.19650178965140652,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        0.05158620025226478,
+        0.389193446158275,
+        0.14872572254367952
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 31,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05631414800154744,
+      "elapsed_seconds": 0.058854408000115654
+    },
+    {
+      "group": 3,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        44.0,
+        50.0,
+        73.38
+      ],
+      "train_objective": 0.30051917116957294,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        0.22475214997821322,
+        0.4649476313640143,
+        0.21185773216649112
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 26,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.06609998900012215,
+      "elapsed_seconds": 0.06837521399984325
+    },
+    {
+      "group": 3,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        11.0,
+        32.0,
+        68.81
+      ],
+      "train_objective": 0.07403209446391278,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        0.06733578045664729,
+        0.0467397426403006,
+        0.10802076029479005
+      ],
+      "max_parity_error": 2.7755575615628914e-16,
+      "selected_evaluation": 19,
+      "warning_count": 0,
+      "proposals": 16403,
+      "invalid": 2124,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.0416964000005464,
+      "acquisition_seconds": 0.6106742629990549,
+      "objective_seconds": 0.09967247599797702,
+      "elapsed_seconds": 1.754436012000042
+    },
+    {
+      "group": 3,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        15.0,
+        45.0,
+        69.89
+      ],
+      "train_objective": 0.042277359382141916,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        -0.09676007102345804,
+        0.2119262073458496,
+        0.011665941824033686
+      ],
+      "max_parity_error": 2.5326962749261384e-16,
+      "selected_evaluation": 13,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.09955319000164309,
+      "elapsed_seconds": 0.102645190000203
+    },
+    {
+      "group": 3,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        14.0,
+        31.0,
+        51.55
+      ],
+      "train_objective": 0.18421427448960348,
+      "training_seeds": [
+        43007,
+        43008,
+        43009
+      ],
+      "training_reference": [
+        -0.23909416450325444,
+        0.20831613700193222,
+        0.5834208509701326
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 42,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08359243300128583,
+      "elapsed_seconds": 0.08578957800000353
+    },
+    {
+      "group": 4,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        39.0,
+        48.0,
+        50.52
+      ],
+      "train_objective": 1.3285590467169694,
+      "training_seeds": [
+        43010
+      ],
+      "training_reference": [
+        1.3285590467169694
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 30,
+      "warning_count": 0,
+      "proposals": 16402,
+      "invalid": 2090,
+      "duplicates": 1,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2671400279996305,
+      "acquisition_seconds": 0.6655150360002153,
+      "objective_seconds": 0.02397371300003215,
+      "elapsed_seconds": 1.9587023270000827
+    },
+    {
+      "group": 4,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        22.0,
+        71.0,
+        53.52
+      ],
+      "train_objective": 1.0653352315484752,
+      "training_seeds": [
+        43010
+      ],
+      "training_reference": [
+        1.0653352315484752
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 28,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01765527499946984,
+      "elapsed_seconds": 0.019990458999927796
+    },
+    {
+      "group": 4,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        26.0,
+        79.0,
+        53.13
+      ],
+      "train_objective": 1.1259341304295643,
+      "training_seeds": [
+        43010
+      ],
+      "training_reference": [
+        1.125934130429564
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 39,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01817720100052611,
+      "elapsed_seconds": 0.020465954999963287
+    },
+    {
+      "group": 4,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        24.0,
+        28.0,
+        51.08
+      ],
+      "train_objective": 1.1054775776937245,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        1.031175059667799,
+        1.1961692240482218,
+        1.0890884493651527
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 23,
+      "warning_count": 44,
+      "proposals": 16402,
+      "invalid": 2090,
+      "duplicates": 1,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9100118489991473,
+      "acquisition_seconds": 0.6716328679999606,
+      "objective_seconds": 0.06633285299903946,
+      "elapsed_seconds": 1.649851506000232
+    },
+    {
+      "group": 4,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        22.0,
+        26.0,
+        51.58
+      ],
+      "train_objective": 0.7195788167328843,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        0.7375366448825028,
+        0.5191773308107434,
+        0.9020224745054068
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 4,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.07306642299863597,
+      "elapsed_seconds": 0.07639547200005836
+    },
+    {
+      "group": 4,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        17.0,
+        23.0,
+        59.77
+      ],
+      "train_objective": 0.7801539281569997,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        0.2807210688687491,
+        0.5825802986113999,
+        1.47716041699085
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 40,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.06405889900270267,
+      "elapsed_seconds": 0.06617322100009915
+    },
+    {
+      "group": 4,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        50.0,
+        52.0,
+        56.0
+      ],
+      "train_objective": 0.749049532141564,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        0.6621466625422118,
+        0.7924812637213723,
+        0.7925206701611083
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 38,
+      "warning_count": 7,
+      "proposals": 16402,
+      "invalid": 2090,
+      "duplicates": 1,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2727439010004673,
+      "acquisition_seconds": 0.649368018001951,
+      "objective_seconds": 0.11418221899702985,
+      "elapsed_seconds": 2.038930008999614
+    },
+    {
+      "group": 4,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        49.0,
+        50.0,
+        64.2
+      ],
+      "train_objective": 0.7563132008497006,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        0.691522605551655,
+        0.5753063248511314,
+        1.0021106721463156
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 46,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.10544585699972231,
+      "elapsed_seconds": 0.10887252500015165
+    },
+    {
+      "group": 4,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        17.0,
+        23.0,
+        59.77
+      ],
+      "train_objective": 0.701249963251842,
+      "training_seeds": [
+        43010,
+        43011,
+        43012
+      ],
+      "training_reference": [
+        0.148631512153649,
+        0.7708386465933221,
+        1.1842797310085544
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 40,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08755676099826815,
+      "elapsed_seconds": 0.09175605500013262
+    },
+    {
+      "group": 5,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        28.0,
+        59.0,
+        55.17
+      ],
+      "train_objective": 0.8013847336954999,
+      "training_seeds": [
+        43013
+      ],
+      "training_reference": [
+        0.8013847336954999
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 42,
+      "warning_count": 2,
+      "proposals": 16402,
+      "invalid": 2093,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9811163650001617,
+      "acquisition_seconds": 0.5381104040011451,
+      "objective_seconds": 0.02166954599897508,
+      "elapsed_seconds": 1.54250490000004
+    },
+    {
+      "group": 5,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        26.0,
+        58.0,
+        60.12
+      ],
+      "train_objective": 0.8060595676032432,
+      "training_seeds": [
+        43013
+      ],
+      "training_reference": [
+        0.8060595676032432
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 26,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.021675016001609038,
+      "elapsed_seconds": 0.02451088099996923
+    },
+    {
+      "group": 5,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        24.0,
+        50.0,
+        55.9
+      ],
+      "train_objective": 0.7797339753134863,
+      "training_seeds": [
+        43013
+      ],
+      "training_reference": [
+        0.7797339753134863
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 13,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.018779015998461546,
+      "elapsed_seconds": 0.021057174999896233
+    },
+    {
+      "group": 5,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        36.0,
+        68.0,
+        50.14
+      ],
+      "train_objective": 0.46776959041669947,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.8078512326883243,
+        0.4000398705724324,
+        0.1954176679893419
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 47,
+      "warning_count": 2,
+      "proposals": 16402,
+      "invalid": 2093,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.1730304100019566,
+      "acquisition_seconds": 0.6480815809991327,
+      "objective_seconds": 0.06633506500202202,
+      "elapsed_seconds": 1.8897691269999086
+    },
+    {
+      "group": 5,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        31.0,
+        45.0,
+        74.8
+      ],
+      "train_objective": 0.39887584291667527,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.5864782602151859,
+        0.8667112608241132,
+        -0.2565619922892729
+      ],
+      "max_parity_error": 4.996003610813204e-16,
+      "selected_evaluation": 27,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05238894400145,
+      "elapsed_seconds": 0.05469923700002255
+    },
+    {
+      "group": 5,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        16.0,
+        78.0,
+        61.42
+      ],
+      "train_objective": 0.377298175150726,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.6893787450180753,
+        0.685408827606205,
+        -0.24289304717210203
+      ],
+      "max_parity_error": 5.273559366969494e-16,
+      "selected_evaluation": 20,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05195003799872211,
+      "elapsed_seconds": 0.054140986999755114
+    },
+    {
+      "group": 5,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        35.0,
+        64.0,
+        72.66
+      ],
+      "train_objective": 0.3876423169037418,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.18350308144609362,
+        0.679981364077328,
+        0.29944250518780385
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 19,
+      "warning_count": 2,
+      "proposals": 16402,
+      "invalid": 2093,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.92581355700122,
+      "acquisition_seconds": 0.5495302170002105,
+      "objective_seconds": 0.09490486600179793,
+      "elapsed_seconds": 1.5722298910000063
+    },
+    {
+      "group": 5,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        10.0,
+        98.0,
+        58.08
+      ],
+      "train_objective": 0.3502342313238664,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.1372336905374477,
+        0.7035515178438229,
+        0.20991748559032883
+      ],
+      "max_parity_error": 2.7755575615628914e-16,
+      "selected_evaluation": 40,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08686402599869325,
+      "elapsed_seconds": 0.0892294039999797
+    },
+    {
+      "group": 5,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        8.0,
+        80.0,
+        57.6
+      ],
+      "train_objective": 0.33531795763481814,
+      "training_seeds": [
+        43013,
+        43014,
+        43015
+      ],
+      "training_reference": [
+        0.04974352073282533,
+        0.592943599932431,
+        0.3632667522391985
+      ],
+      "max_parity_error": 3.0531133177191805e-16,
+      "selected_evaluation": 40,
+      "warning_count": 0,
+      "proposals": 56,
+      "invalid": 8,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08572238800024934,
+      "elapsed_seconds": 0.0879417280002599
+    },
+    {
+      "group": 6,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        40.0,
+        99.0,
+        51.35
+      ],
+      "train_objective": 1.9253275303383612,
+      "training_seeds": [
+        43016
+      ],
+      "training_reference": [
+        1.9253275303383612
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 36,
+      "warning_count": 4,
+      "proposals": 16402,
+      "invalid": 2149,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2038302630012367,
+      "acquisition_seconds": 0.636223121999592,
+      "objective_seconds": 0.02237211299734554,
+      "elapsed_seconds": 1.864149802999691
+    },
+    {
+      "group": 6,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        45.0,
+        85.0,
+        50.4
+      ],
+      "train_objective": 1.8599776978914209,
+      "training_seeds": [
+        43016
+      ],
+      "training_reference": [
+        1.859977697891421
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 20,
+      "warning_count": 0,
+      "proposals": 59,
+      "invalid": 11,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.017443904999709048,
+      "elapsed_seconds": 0.019695515999956115
+    },
+    {
+      "group": 6,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        40.0,
+        99.0,
+        58.44
+      ],
+      "train_objective": 1.8982518266451356,
+      "training_seeds": [
+        43016
+      ],
+      "training_reference": [
+        1.8982518266451351
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 22,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01768540000102803,
+      "elapsed_seconds": 0.019759833000080107
+    },
+    {
+      "group": 6,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        15.0,
+        26.0,
+        72.44
+      ],
+      "train_objective": 1.0835006722458178,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.6012469314971574,
+        1.3083100463571102,
+        0.3409450388831864
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 28,
+      "warning_count": 0,
+      "proposals": 16402,
+      "invalid": 2149,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.110593219999373,
+      "acquisition_seconds": 0.6958356680006546,
+      "objective_seconds": 0.06912870600217502,
+      "elapsed_seconds": 1.8774522880003133
+    },
+    {
+      "group": 6,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        12.0,
+        33.0,
+        66.86
+      ],
+      "train_objective": 1.0065967430389768,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.666633979063011,
+        1.354268285715341,
+        -0.0011120356614219061
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 27,
+      "warning_count": 0,
+      "proposals": 59,
+      "invalid": 11,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05516833999899973,
+      "elapsed_seconds": 0.05808096500004467
+    },
+    {
+      "group": 6,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        15.0,
+        42.0,
+        69.96
+      ],
+      "train_objective": 0.9868672806874453,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.701522721182473,
+        1.5162963515603418,
+        -0.25721723068047925
+      ],
+      "max_parity_error": 6.661338147750939e-16,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05661784299900319,
+      "elapsed_seconds": 0.05876517500018963
+    },
+    {
+      "group": 6,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        7.0,
+        25.0,
+        61.78
+      ],
+      "train_objective": 0.884867627952155,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.217128182469722,
+        1.4078124826962053,
+        0.029662218690537877
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 32,
+      "warning_count": 11,
+      "proposals": 16402,
+      "invalid": 2149,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9328157930012821,
+      "acquisition_seconds": 0.5523128069999075,
+      "objective_seconds": 0.09719302299754418,
+      "elapsed_seconds": 1.584084608000012
+    },
+    {
+      "group": 6,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        12.0,
+        33.0,
+        66.86
+      ],
+      "train_objective": 0.8196242542773149,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.2264732232182836,
+        1.3130367501702076,
+        -0.08063721055654695
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 27,
+      "warning_count": 0,
+      "proposals": 59,
+      "invalid": 11,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.09368901400011964,
+      "elapsed_seconds": 0.09645720099979371
+    },
+    {
+      "group": 6,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        15.0,
+        42.0,
+        69.96
+      ],
+      "train_objective": 0.8176956551553872,
+      "training_seeds": [
+        43016,
+        43017,
+        43018
+      ],
+      "training_reference": [
+        1.340823180880728,
+        1.2886679162190384,
+        -0.17640413163360413
+      ],
+      "max_parity_error": 6.661338147750939e-16,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.09074411400069948,
+      "elapsed_seconds": 0.09319105699978536
+    },
+    {
+      "group": 7,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        45.0,
+        63.0,
+        54.31
+      ],
+      "train_objective": 0.9817711807949064,
+      "training_seeds": [
+        43019
+      ],
+      "training_reference": [
+        0.9817711807949064
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 38,
+      "warning_count": 5,
+      "proposals": 16401,
+      "invalid": 2141,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9885723130005317,
+      "acquisition_seconds": 0.531073385999207,
+      "objective_seconds": 0.02270283799862227,
+      "elapsed_seconds": 1.544074602999899
+    },
+    {
+      "group": 7,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        28.0,
+        47.0,
+        50.88
+      ],
+      "train_objective": 0.861391075942682,
+      "training_seeds": [
+        43019
+      ],
+      "training_reference": [
+        0.861391075942682
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 18,
+      "warning_count": 0,
+      "proposals": 51,
+      "invalid": 3,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01894490900076562,
+      "elapsed_seconds": 0.02098740999963411
+    },
+    {
+      "group": 7,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        47.0,
+        53.0,
+        68.07
+      ],
+      "train_objective": 0.8822588142001819,
+      "training_seeds": [
+        43019
+      ],
+      "training_reference": [
+        0.8822588142001819
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 26,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01771183199934967,
+      "elapsed_seconds": 0.019703067000136798
+    },
+    {
+      "group": 7,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        47.0,
+        98.0,
+        70.98
+      ],
+      "train_objective": 0.5916323111707867,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.7767877450330957,
+        0.6403983356323938,
+        0.357710852846871
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 46,
+      "warning_count": 9,
+      "proposals": 16401,
+      "invalid": 2141,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.1021709829992687,
+      "acquisition_seconds": 0.6478152679997038,
+      "objective_seconds": 0.06433679500105427,
+      "elapsed_seconds": 1.8162627290003002
+    },
+    {
+      "group": 7,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        22.0,
+        54.0,
+        60.24
+      ],
+      "train_objective": 0.6328097279227373,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.7072539075068057,
+        0.9930333762697694,
+        0.19814189999163673
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 34,
+      "warning_count": 0,
+      "proposals": 51,
+      "invalid": 3,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.0547316519987362,
+      "elapsed_seconds": 0.05684857100004592
+    },
+    {
+      "group": 7,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        26.0,
+        60.0,
+        58.16
+      ],
+      "train_objective": 0.595502138945388,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.7329525609288828,
+        0.9762218959998615,
+        0.07733195990741948
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 47,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05829675700078951,
+      "elapsed_seconds": 0.0607465959997171
+    },
+    {
+      "group": 7,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        46.0,
+        89.0,
+        68.36
+      ],
+      "train_objective": 0.5646152164102051,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.2799212440818627,
+        0.755299882787464,
+        0.6586245223612888
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 43,
+      "warning_count": 7,
+      "proposals": 16401,
+      "invalid": 2141,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.0787357489998612,
+      "acquisition_seconds": 0.5446586269999898,
+      "objective_seconds": 0.10034658200129343,
+      "elapsed_seconds": 1.7261791000000812
+    },
+    {
+      "group": 7,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        45.0,
+        86.0,
+        54.68
+      ],
+      "train_objective": 0.530028935534074,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.23778409583933996,
+        0.772421202874665,
+        0.5798815078882178
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 22,
+      "warning_count": 0,
+      "proposals": 51,
+      "invalid": 3,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.10122400799946263,
+      "elapsed_seconds": 0.10356712000020707
+    },
+    {
+      "group": 7,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        46.0,
+        90.0,
+        69.13
+      ],
+      "train_objective": 0.5652399795543653,
+      "training_seeds": [
+        43019,
+        43020,
+        43021
+      ],
+      "training_reference": [
+        0.2655446427978823,
+        0.7436416921504695,
+        0.6865336037147449
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 33,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08759932399834724,
+      "elapsed_seconds": 0.08980948799990074
+    },
+    {
+      "group": 8,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        41.0,
+        78.0,
+        53.7
+      ],
+      "train_objective": 0.44246158837962773,
+      "training_seeds": [
+        43022
+      ],
+      "training_reference": [
+        0.44246158837962773
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 16402,
+      "invalid": 2111,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2912470399996892,
+      "acquisition_seconds": 0.632769974999519,
+      "objective_seconds": 0.023135771001761896,
+      "elapsed_seconds": 1.9489400369998293
+    },
+    {
+      "group": 8,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        12.0,
+        43.0,
+        50.53
+      ],
+      "train_objective": 0.4013794741681717,
+      "training_seeds": [
+        43022
+      ],
+      "training_reference": [
+        0.4013794741681717
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 15,
+      "warning_count": 0,
+      "proposals": 53,
+      "invalid": 5,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.017247150000002875,
+      "elapsed_seconds": 0.01942825299965989
+    },
+    {
+      "group": 8,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        27.0,
+        56.0,
+        52.2
+      ],
+      "train_objective": 0.44792549402532394,
+      "training_seeds": [
+        43022
+      ],
+      "training_reference": [
+        0.44792549402532394
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 47,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01750835599978018,
+      "elapsed_seconds": 0.019456897000054596
+    },
+    {
+      "group": 8,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        20.0,
+        22.0,
+        74.83
+      ],
+      "train_objective": 0.1898729097802865,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        -0.20103298879471643,
+        0.4681663603074117,
+        0.3024853578281644
+      ],
+      "max_parity_error": 2.7755575615628914e-16,
+      "selected_evaluation": 34,
+      "warning_count": 24,
+      "proposals": 16402,
+      "invalid": 2111,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.0400822060000792,
+      "acquisition_seconds": 0.6026711749996139,
+      "objective_seconds": 0.06668141700038177,
+      "elapsed_seconds": 1.7113998210002137
+    },
+    {
+      "group": 8,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        12.0,
+        43.0,
+        50.53
+      ],
+      "train_objective": 0.16392057419763215,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        0.4013794741681717,
+        0.2905967621273538,
+        -0.20021451370262905
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 15,
+      "warning_count": 0,
+      "proposals": 53,
+      "invalid": 5,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.051224869998804934,
+      "elapsed_seconds": 0.05337704699968526
+    },
+    {
+      "group": 8,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        12.0,
+        43.0,
+        50.53
+      ],
+      "train_objective": 0.16392057419763215,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        0.4013794741681717,
+        0.2905967621273538,
+        -0.20021451370262905
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 15,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.056750691000615916,
+      "elapsed_seconds": 0.05911950700010493
+    },
+    {
+      "group": 8,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        23.0,
+        26.0,
+        73.15
+      ],
+      "train_objective": 0.5809406584401104,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        0.2519313634950269,
+        0.9640648783523327,
+        0.5268257334729719
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 24,
+      "warning_count": 1,
+      "proposals": 16402,
+      "invalid": 2111,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.0146643900002346,
+      "acquisition_seconds": 0.5218584800004464,
+      "objective_seconds": 0.09188430199992581,
+      "elapsed_seconds": 1.6302863279997837
+    },
+    {
+      "group": 8,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        16.0,
+        36.0,
+        65.9
+      ],
+      "train_objective": 0.564172734361256,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        0.14263403643396388,
+        0.99919240973363,
+        0.5506917569161742
+      ],
+      "max_parity_error": 1.3877787807814457e-16,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 53,
+      "invalid": 5,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08865057400089427,
+      "elapsed_seconds": 0.09093512099980217
+    },
+    {
+      "group": 8,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        12.0,
+        39.0,
+        70.5
+      ],
+      "train_objective": 0.5262137503933767,
+      "training_seeds": [
+        43022,
+        43023,
+        43024
+      ],
+      "training_reference": [
+        0.09172981546410015,
+        0.9964039552659397,
+        0.49050748045009
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 43,
+      "warning_count": 0,
+      "proposals": 54,
+      "invalid": 6,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.0878252189977502,
+      "elapsed_seconds": 0.08998242699999537
+    },
+    {
+      "group": 9,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        22.0,
+        98.0,
+        50.46
+      ],
+      "train_objective": 0.9921868727164794,
+      "training_seeds": [
+        43025
+      ],
+      "training_reference": [
+        0.9921868727164794
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 36,
+      "warning_count": 2,
+      "proposals": 16403,
+      "invalid": 2143,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.9697231029986142,
+      "acquisition_seconds": 0.5265559339991341,
+      "objective_seconds": 0.02091863199848376,
+      "elapsed_seconds": 1.5187699929997507
+    },
+    {
+      "group": 9,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        21.0,
+        96.0,
+        51.01
+      ],
+      "train_objective": 0.793827661964962,
+      "training_seeds": [
+        43025
+      ],
+      "training_reference": [
+        0.793827661964962
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 18,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01949345999992147,
+      "elapsed_seconds": 0.021990639000250667
+    },
+    {
+      "group": 9,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        37.0,
+        95.0,
+        74.6
+      ],
+      "train_objective": 0.711020023202846,
+      "training_seeds": [
+        43025
+      ],
+      "training_reference": [
+        0.711020023202846
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 13,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.019834867998724803,
+      "elapsed_seconds": 0.022196549999989656
+    },
+    {
+      "group": 9,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        38.0,
+        81.0,
+        60.06
+      ],
+      "train_objective": 0.9441671855132281,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.6396705751182163,
+        1.31546033316382,
+        0.877370648257648
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 46,
+      "warning_count": 1,
+      "proposals": 16403,
+      "invalid": 2143,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2534826670007533,
+      "acquisition_seconds": 0.6799842170003103,
+      "objective_seconds": 0.07076105000123789,
+      "elapsed_seconds": 2.0063347850000355
+    },
+    {
+      "group": 9,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        36.0,
+        88.0,
+        62.03
+      ],
+      "train_objective": 0.932718115030507,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.6060513681886703,
+        1.2912879816549372,
+        0.9008149952479133
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.058672982001553464,
+      "elapsed_seconds": 0.061145978000240575
+    },
+    {
+      "group": 9,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        40.0,
+        84.0,
+        72.17
+      ],
+      "train_objective": 0.9150055070201062,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.5829041157708598,
+        1.2595007045346704,
+        0.9026117007547884
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 38,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08150100500324697,
+      "elapsed_seconds": 0.08542352900030892
+    },
+    {
+      "group": 9,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        41.0,
+        66.0,
+        59.66
+      ],
+      "train_objective": 0.6293832520292207,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.5306289198565364,
+        0.6232097734146046,
+        0.7343110628165213
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 23,
+      "warning_count": 0,
+      "proposals": 16403,
+      "invalid": 2143,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2267951789976905,
+      "acquisition_seconds": 0.5698346009999113,
+      "objective_seconds": 0.10231011300129467,
+      "elapsed_seconds": 1.9011551160001545
+    },
+    {
+      "group": 9,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        36.0,
+        88.0,
+        62.03
+      ],
+      "train_objective": 0.5978211067122569,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.5232249745483173,
+        0.6467486691123908,
+        0.6234896764760621
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 41,
+      "warning_count": 0,
+      "proposals": 57,
+      "invalid": 9,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08773705400199105,
+      "elapsed_seconds": 0.09044138999979623
+    },
+    {
+      "group": 9,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        40.0,
+        84.0,
+        72.17
+      ],
+      "train_objective": 0.593398003754508,
+      "training_seeds": [
+        43025,
+        43026,
+        43027
+      ],
+      "training_reference": [
+        0.5020144978335701,
+        0.6375361655397013,
+        0.6406433478902528
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 38,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.0918275990006805,
+      "elapsed_seconds": 0.09435230600001887
+    },
+    {
+      "group": 10,
+      "arm": "single900",
+      "method": "bo",
+      "params": [
+        38.0,
+        58.0,
+        74.51
+      ],
+      "train_objective": 1.29180068337575,
+      "training_seeds": [
+        43028
+      ],
+      "training_reference": [
+        1.2918006833757503
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 42,
+      "warning_count": 1,
+      "proposals": 16403,
+      "invalid": 2191,
+      "duplicates": 0,
+      "pool_duplicates": 1,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.136076935001256,
+      "acquisition_seconds": 0.6182502769993334,
+      "objective_seconds": 0.024213472002429626,
+      "elapsed_seconds": 1.7804111090003971
+    },
+    {
+      "group": 10,
+      "arm": "single900",
+      "method": "random",
+      "params": [
+        16.0,
+        24.0,
+        56.37
+      ],
+      "train_objective": 1.330774276483323,
+      "training_seeds": [
+        43028
+      ],
+      "training_reference": [
+        1.330774276483323
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 26,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.01781756300260895,
+      "elapsed_seconds": 0.020181417999992846
+    },
+    {
+      "group": 10,
+      "arm": "single900",
+      "method": "sobol",
+      "params": [
+        40.0,
+        59.0,
+        70.86
+      ],
+      "train_objective": 1.2196724205803608,
+      "training_seeds": [
+        43028
+      ],
+      "training_reference": [
+        1.2196724205803613
+      ],
+      "max_parity_error": 4.440892098500626e-16,
+      "selected_evaluation": 44,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.017689323999547923,
+      "elapsed_seconds": 0.019776286999785953
+    },
+    {
+      "group": 10,
+      "arm": "multi900",
+      "method": "bo",
+      "params": [
+        50.0,
+        83.0,
+        62.0
+      ],
+      "train_objective": 0.6257201660160998,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        0.9129946222925545,
+        0.9727596592411663,
+        -0.008593783485421055
+      ],
+      "max_parity_error": 2.220446049250313e-16,
+      "selected_evaluation": 30,
+      "warning_count": 0,
+      "proposals": 16403,
+      "invalid": 2191,
+      "duplicates": 0,
+      "pool_duplicates": 1,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.251552314001401,
+      "acquisition_seconds": 0.5793693039991012,
+      "objective_seconds": 0.06938477600033366,
+      "elapsed_seconds": 1.902724267999929
+    },
+    {
+      "group": 10,
+      "arm": "multi900",
+      "method": "random",
+      "params": [
+        49.0,
+        83.0,
+        55.39
+      ],
+      "train_objective": 0.6159630693093218,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        0.9057607651169705,
+        0.928938143729481,
+        0.013190299081513795
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 6,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05477994100010619,
+      "elapsed_seconds": 0.05734011900040059
+    },
+    {
+      "group": 10,
+      "arm": "multi900",
+      "method": "sobol",
+      "params": [
+        39.0,
+        67.0,
+        52.37
+      ],
+      "train_objective": 0.6316472944712886,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        1.0323031753113503,
+        0.6889858533613099,
+        0.1736528547412057
+      ],
+      "max_parity_error": 0.0,
+      "selected_evaluation": 23,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.05505463899999086,
+      "elapsed_seconds": 0.05738421500018376
+    },
+    {
+      "group": 10,
+      "arm": "multi1800",
+      "method": "bo",
+      "params": [
+        30.0,
+        56.0,
+        50.33
+      ],
+      "train_objective": 0.38924898684765036,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        0.3194924524055619,
+        0.5592227459115493,
+        0.2890317622258405
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 12,
+      "warning_count": 14,
+      "proposals": 16403,
+      "invalid": 2191,
+      "duplicates": 0,
+      "pool_duplicates": 1,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 1.2206578660006926,
+      "acquisition_seconds": 0.5455587780006681,
+      "objective_seconds": 0.10500335000006089,
+      "elapsed_seconds": 1.873677784999927
+    },
+    {
+      "group": 10,
+      "arm": "multi1800",
+      "method": "random",
+      "params": [
+        30.0,
+        56.0,
+        50.33
+      ],
+      "train_objective": 0.38924898684765036,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        0.3194924524055619,
+        0.5592227459115493,
+        0.2890317622258405
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 12,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08509459400193009,
+      "elapsed_seconds": 0.08738473999983398
+    },
+    {
+      "group": 10,
+      "arm": "multi1800",
+      "method": "sobol",
+      "params": [
+        30.0,
+        56.0,
+        50.33
+      ],
+      "train_objective": 0.38924898684765036,
+      "training_seeds": [
+        43028,
+        43029,
+        43030
+      ],
+      "training_reference": [
+        0.3194924524055619,
+        0.5592227459115493,
+        0.2890317622258405
+      ],
+      "max_parity_error": 3.3306690738754696e-16,
+      "selected_evaluation": 12,
+      "warning_count": 0,
+      "proposals": 55,
+      "invalid": 7,
+      "duplicates": 0,
+      "pool_duplicates": 0,
+      "attempted": 48,
+      "unique": 48,
+      "successful": 48,
+      "failed": 0,
+      "fallback": 0,
+      "local_failures": 0,
+      "model_seconds": 0.0,
+      "acquisition_seconds": 0.0,
+      "objective_seconds": 0.08533107199900769,
+      "elapsed_seconds": 0.08753459599984126
+    }
+  ]
+}

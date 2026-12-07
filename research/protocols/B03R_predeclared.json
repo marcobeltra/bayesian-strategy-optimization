@@ -1,0 +1,122 @@
+{
+  "status": "B03R frozen after observing B03 stress results, before generating or evaluating new paths; design revision, not a fully independent confirmatory study",
+  "scenarios": {
+    "stationary_regime": [
+      42001,
+      42002,
+      42003,
+      42004,
+      42005,
+      42006,
+      42007,
+      42008,
+      42009,
+      42010
+    ]
+  },
+  "search_seed_rule": "market seed + 10000",
+  "methods": [
+    "bo",
+    "random",
+    "sobol"
+  ],
+  "n_days": 1500,
+  "warmup": 100,
+  "train": [
+    100,
+    1000
+  ],
+  "holdout": [
+    1000,
+    1500
+  ],
+  "selection": "maximize training net portfolio Sharpe; earliest observation breaks exact ties; no validation stage; all parameters frozen across all paths before any holdout scoring",
+  "initial_unique": 16,
+  "budget": 48,
+  "pool_size": 512,
+  "domain": [
+    [
+      5,
+      50
+    ],
+    [
+      20,
+      100
+    ],
+    [
+      50,
+      75
+    ]
+  ],
+  "decimals": [
+    0,
+    0,
+    2
+  ],
+  "constraint": "fast < slow",
+  "gp_ei": "unchanged B01/B02 GP and EI; strategy rounded feasible random pool, no continuous refinement",
+  "cost_bps": 5,
+  "rf": 0,
+  "cash_return": 0,
+  "annualization": 252,
+  "sharpe_ddof": 0,
+  "fixed_trend": [
+    20,
+    60,
+    65
+  ],
+  "benchmarks": [
+    "fixed",
+    "equal_weight",
+    "cash"
+  ],
+  "execution": "next-open, reset to cash before each window, prior indicator history retained, no forced liquidation, no leverage, 1/4 target per active asset; one-way notional cost",
+  "failure_policy": "reject invalid and duplicate candidates before objective; abort on objective failure, preserve ledger, no seed replacements; common prefixes verified",
+  "sensitivity": "hold selected parameters fixed; re-evaluate at 0 and 10 bps without retuning; descriptive only",
+  "figures": "example seed 42001 fixed in advance; all ten paths in every primary aggregate; preserve and disclose prior stress and GBM controls separately",
+  "interpretation": "stationary regime law; independent regime and innovation paths; same unconditional distribution across train and holdout; finite paths may differ; no calibration; descriptive simulation; original B03 retained as stress experiment",
+  "generator": {
+    "base_mu": [
+      0.08,
+      0.1,
+      0.12,
+      0.06
+    ],
+    "base_sigma": [
+      0.2,
+      0.24,
+      0.3,
+      0.18
+    ],
+    "regimes": [
+      "base",
+      "stress",
+      "expansion",
+      "sideways"
+    ],
+    "stationary_weights": [
+      0.6,
+      0.1,
+      0.2,
+      0.1
+    ],
+    "drift_shift": [
+      0,
+      -0.32,
+      0.17,
+      -0.07
+    ],
+    "vol_multiplier": [
+      1,
+      1.5,
+      0.85,
+      0.85
+    ],
+    "daily_refresh_probability": 0.01,
+    "initial": "stationary weights",
+    "jump_intensity_annual": 3,
+    "jump_log_sd": 0.03,
+    "asset_mean_annual_diffusion_drift": 0.085,
+    "no_selection": "no regeneration, seed replacement or additional tuning after results; prior B03 8 stress and 2 GBM preserved"
+  }
+}

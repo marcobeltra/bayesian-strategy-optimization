@@ -1,0 +1,10 @@
+item,value
+passive100_population_sharpe,0.42208808066197956
+oracle_out_of_stress,0.5992391260711873
+oracle_out_of_stress_and_sideways,0.6067133783928909
+grid_min,0.028576197875540336
+grid_median,0.40251258962612424
+grid_max,0.4358971810293516
+fixed_20_60_65_population,0.4151046175018685
+sd_900d_sharpe_fixed_rule,0.6203719406521611
+sd_500d_sharpe_fixed_rule,0.8125192183356229

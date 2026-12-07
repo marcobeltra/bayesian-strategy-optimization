@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "7032160e3b8b22feef9f06191a99e6b3beb505c415dc87128fcb37f621efc282",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "optimum": 0.39788735772973816,
+  "sign": "maximize negative Branin",
+  "completed_runs": 30
+}

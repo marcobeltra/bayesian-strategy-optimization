@@ -1,0 +1,14 @@
+check,result,detail
+Empirical transition matrix ~ (1-p)I + p 1 pi^T (24 x 60k days),PASS,max abs dev 0.0004
+Occupation frequencies ~ stationary pi within 3 autocorrelation-adjusted SE (24 x 60k days),PASS,"occ [0.6048, 0.0962, 0.2015, 0.0976] SE [0.0058, 0.0035, 0.0047, 0.0035]"
+Initial state ~ pi (5000 seeds),PASS,"[0.609, 0.093, 0.197, 0.101]"
+Base-regime annual log drift within 3 SE of mu - sigma^2/2,PASS,"SE [0.018, 0.022, 0.027, 0.017]"
+Base-regime daily variance = sigma^2 dt + jump var,PASS,"[1.002, 1.001, 0.999, 0.999]"
+Overnight innovations reproduce CORR (base regime),PASS,max dev 0.009
+Overnight / total diffusion variance share = 25% (base regime),PASS,"[0.249, 0.249, 0.25, 0.251]"
+Overnight and intraday innovations uncorrelated,PASS,ok
+"OHLC invariants on 60k x 4 bars (Low<=min(O,C)<=max(O,C)<=High, all >0)",PASS,ok
+Regime is common to all four assets (single chain),PASS,by construction
+Prefix invariance: first 1000 rows identical whether n_days=1000 or 1500 (no split input),PASS,ok
+Different seeds give uncorrelated innovations,PASS,corr 0.0114
+"8.5% = asset-average stationary ARITHMETIC diffusion drift parameter (not log growth, not portfolio return)",PASS,arith diffusion drift 0.0850; + jump compensator 0.00135; asset-average expected LOG drift 0.0564

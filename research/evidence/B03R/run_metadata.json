@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "74378ea55b9f08e6150da13723e69d6de7f1bf87a619bea6855eae3eff14fa4d",
+  "selection_sha256": "c6a55d7789ff106af7dca98bdac75398220adee4a4ff0b50092d148ca769d7cb",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "workers": 4,
+  "elapsed_seconds": 25.954337853999732,
+  "paths": 10,
+  "search_runs": 30,
+  "search_evaluations": 1440,
+  "metric_rows": 120,
+  "daily_rows": 84000
+}

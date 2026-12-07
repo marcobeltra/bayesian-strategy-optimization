@@ -1,0 +1,26 @@
+{
+  "function": "sin(2*pi*x)+0.45*cos(5*pi*x)+0.3*x",
+  "initial_x": [
+    0.05,
+    0.3,
+    0.57,
+    0.88
+  ],
+  "initial_y": [
+    0.6422150459088939,
+    1.0410565162951535,
+    -0.6557322274498376,
+    -0.2814894584599623
+  ],
+  "next_x": 0.242,
+  "next_y": 0.7157672010369567,
+  "following_proposal": 0.352,
+  "gp_seeds": [
+    42001,
+    42002
+  ],
+  "kernel_before": "1**2 * Matern(length_scale=0.0833, nu=2.5)",
+  "kernel_after": "0.987**2 * Matern(length_scale=0.0994, nu=2.5)",
+  "grid_n": 501,
+  "xi": 0.01
+}

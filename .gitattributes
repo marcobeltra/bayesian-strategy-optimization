@@ -1,0 +1,10 @@
+# Preserve archive bytes and SHA-256 manifests across platforms.
+* -text
+*.png binary
+*.pdf binary
+*.gz binary
+# Generated Matplotlib SVG paths contain intentional formatting whitespace.
+final_evidence/figures/*.svg -whitespace
+research/evidence/**/figures/*.svg -whitespace
+supplementary/signal_diagnostic/*.svg -whitespace
+*.csv whitespace=cr-at-eol
