@@ -4,7 +4,7 @@
 
 Bayesian Strategy Optimization is a standalone Python research project studying whether Gaussian-process Bayesian optimization can improve sample-efficient parameter search for systematic investment strategies—and whether in-sample search gains survive fresh observations. The repository separates optimization mechanics, financial generalization, exposure diagnostics and reproducible evidence. It is not a trading system and does not claim investable alpha.
 
-**Version 1.0 — private release candidate.** See [validation and release status](docs/RELEASE_STATUS.md) and the [Research & Technical Report (PDF)](docs/research-technical-report.pdf).
+**Version 1.0.** See [validation and release status](docs/RELEASE_STATUS.md) and the [Research & Technical Report (PDF)](docs/research-technical-report.pdf).
 
 [Architecture](#platform-architecture) · [Research coverage](#optimization-and-experimental-coverage) · [Capabilities](#engineering-and-research-capabilities) · [Research notebooks](#research-notebooks) · [Selected results](#selected-research-results) · [Software structure](#software-structure) · [Validation](#validation-and-reproduction)
 
@@ -22,7 +22,7 @@ The diagram summarizes the executable research framework. Each run begins with 1
 | :---: | :---: | :---: | :---: | :---: |
 | Executed research notebooks | Search methods compared | Financial training designs | Unique objective calls per run | Main-study objective evaluations |
 
-*BO Research Lab private candidate · December 2026. Counts refer to the main benchmark and financial studies, including all three extended training arms; post-hoc diagnostics are excluded. Each study/arm uses ten independent seeds, paths or groups.*
+*BO Research Lab · December 2026. Counts refer to the main benchmark and financial studies, including all three extended training arms; post-hoc diagnostics are excluded. Each study/arm uses ten independent seeds, paths or groups.*
 
 ## Optimization and experimental coverage
 
@@ -133,7 +133,7 @@ python -m pip install --no-build-isolation --no-deps ./research
 python -m pytest -q research/tests
 ```
 
-Open the notebooks with a Jupyter-compatible editor (e.g. VS Code or JupyterLab installed separately), using the `.venv` interpreter. `python -m ipykernel install --user --name bayes-strategy` can register that interpreter if needed. No API credentials, external data, or connection to another project are required. The package uses scikit-learn for GP regression; search orchestration, EI, candidate handling and portfolio accounting are implemented in the research package. The exact Linux dependency snapshot is `requirements-verified.txt` (not a platform-independent lockfile). An independent audit achieved a fresh PyPI installation on Linux Python 3.13.18; Windows/macOS remain untested. See [validation status](docs/VALIDATION.md).
+Open the notebooks with a Jupyter-compatible editor (e.g. VS Code or JupyterLab installed separately), using the `.venv` interpreter. `python -m ipykernel install --user --name bayes-strategy` can register that interpreter if needed. No API credentials, external data, or connection to another project are required. The package uses scikit-learn for GP regression; search orchestration, EI, candidate handling and portfolio accounting are implemented in the research package. The archived Linux dependency snapshot, `requirements-verified.txt`, is for provenance only; do not install it. Notebook export tools are not required for execution and are intentionally excluded from the standard installation. See [dependency security and licensing](docs/DEPENDENCIES.md) before installing. An independent audit achieved a fresh PyPI installation on Linux Python 3.13.18; Windows/macOS remain untested. See [validation status](docs/VALIDATION.md).
 
 ### Reproduce without altering frozen evidence
 
@@ -150,4 +150,4 @@ See [Methods](docs/METHODS.md), [Validation](docs/VALIDATION.md), [Release statu
 
 ## Scope and limitations
 
-The project uses synthetic paths, one mathematical benchmark, a fixed strategy family and finite evaluation budgets. It is a research study, not an empirical claim about market alpha or live deployment readiness. The main synthetic design was revised after exploratory outcomes; the extensions and post-hoc diagnostics are not confirmatory evidence. The immediate train/holdout split retains regime dependence. Ten independent units per design limit inference. The exposure-matched benchmark uses a fixed target, not exact volatility matching. No live-trading readiness or empirical investment performance is claimed. See [methods and limitations](docs/METHODS.md), [contribution and rights](docs/RIGHTS.md) and [release status](docs/RELEASE_STATUS.md).
+The project uses synthetic paths, one mathematical benchmark, a fixed strategy family and finite evaluation budgets. It is a research study, not an empirical claim about market alpha or live deployment readiness. The main synthetic design was revised after exploratory outcomes; the extensions and post-hoc diagnostics are not confirmatory evidence. The immediate train/holdout split retains regime dependence. Ten independent units per design limit inference. The exposure-matched benchmark uses a fixed target, not exact volatility matching. No live-trading readiness or empirical investment performance is claimed. See [methods and limitations](docs/METHODS.md), [contribution and rights](docs/RIGHTS.md) · [copyright notice](COPYRIGHT.md) and [release status](docs/RELEASE_STATUS.md).

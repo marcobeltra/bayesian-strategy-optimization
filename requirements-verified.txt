@@ -1,3 +1,5 @@
+# Historical Linux validation environment: provenance only. DO NOT install this snapshot.
+# Includes archived notebook-export dependencies affected by security advisories.
 # Exact versions present in the offline replay; not a hash-locked wheel manifest.
 asttokens==3.0.1
 attrs==26.1.0
