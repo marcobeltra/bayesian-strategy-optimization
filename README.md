@@ -4,7 +4,7 @@
 
 Bayesian Strategy Optimization is a standalone Python research project studying whether Gaussian-process Bayesian optimization can improve sample-efficient parameter search for systematic investment strategies—and whether in-sample search gains survive fresh observations. The repository separates optimization mechanics, financial generalization, exposure diagnostics and reproducible evidence. It is not a trading system and does not claim investable alpha.
 
-**Version 1.0.** See [validation and release status](docs/RELEASE_STATUS.md) and the [Research & Technical Report (PDF)](docs/research-technical-report.pdf).
+**Version 1.0.0.** See [validation and release status](docs/RELEASE_STATUS.md) and the [Research & Technical Report (PDF)](docs/research-technical-report.pdf).
 
 [Architecture](#platform-architecture) · [Research coverage](#optimization-and-experimental-coverage) · [Capabilities](#engineering-and-research-capabilities) · [Research notebooks](#research-notebooks) · [Selected results](#selected-research-results) · [Software structure](#software-structure) · [Validation](#validation-and-reproduction)
 
@@ -22,7 +22,7 @@ The diagram summarizes the executable research framework. Each run begins with 1
 | :---: | :---: | :---: | :---: | :---: |
 | Executed research notebooks | Search methods compared | Financial training designs | Unique objective calls per run | Main-study objective evaluations |
 
-*BO Research Lab · December 2026. Counts refer to the main benchmark and financial studies, including all three extended training arms; post-hoc diagnostics are excluded. Each study/arm uses ten independent seeds, paths or groups.*
+*Bayesian Strategy Optimization · December 2026. Counts refer to the main benchmark and financial studies, including all three extended training arms; post-hoc diagnostics are excluded. Each study/arm uses ten independent seeds, paths or groups.*
 
 ## Optimization and experimental coverage
 
@@ -59,7 +59,7 @@ The broader evidence archive also contains supplementary diagnostics, robustness
 
 ## Selected research results
 
-All figures and results below are generated from the BO Research Lab.
+All figures and results below are generated from the Bayesian Strategy Optimization.
 
 ### Optimization efficiency
 
@@ -133,7 +133,7 @@ python -m pip install --no-build-isolation --no-deps ./research
 python -m pytest -q research/tests
 ```
 
-Open the notebooks with a Jupyter-compatible editor (e.g. VS Code or JupyterLab installed separately), using the `.venv` interpreter. `python -m ipykernel install --user --name bayes-strategy` can register that interpreter if needed. No API credentials, external data, or connection to another project are required. The package uses scikit-learn for GP regression; search orchestration, EI, candidate handling and portfolio accounting are implemented in the research package. The archived Linux dependency snapshot, `requirements-verified.txt`, is for provenance only; do not install it. Notebook export tools are not required for execution and are intentionally excluded from the standard installation. See [dependency security and licensing](docs/DEPENDENCIES.md) before installing. An independent audit achieved a fresh PyPI installation on Linux Python 3.13.18; Windows/macOS remain untested. See [validation status](docs/VALIDATION.md).
+Open the notebooks with a Jupyter-compatible editor (e.g. VS Code or JupyterLab installed separately), using the `.venv` interpreter. `python -m ipykernel install --user --name bayes-strategy` can register that interpreter if needed. No API credentials, external data, or connection to another project are required. The package uses scikit-learn for GP regression; search orchestration, EI, candidate handling and portfolio accounting are implemented in the research package. The archived Linux dependency snapshot, `requirements-verified.txt`, is for provenance only; do not install it. Notebook export tools are not required for execution and are intentionally excluded from the standard installation. Jinja2 is explicitly declared for pandas DataFrame.style. See [dependency security and licensing](docs/DEPENDENCIES.md) before installing. An independent AI-assisted review achieved a fresh PyPI installation on Linux Python 3.13.18 and executed both notebooks after adding Jinja2 3.1.6. Both notebooks subsequently executed successfully on Linux Python 3.13.5. The final Windows installation and current dependency advisory scan were not completed; see [validation status](docs/VALIDATION.md).
 
 ### Reproduce without altering frozen evidence
 

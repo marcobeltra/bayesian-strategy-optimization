@@ -1,4 +1,4 @@
-# Tested direct dependencies; Python 3.13.x (tested 3.13.5).
+# Canonical direct dependencies; Python 3.13.x. Numerical pins match the validated baseline.
 numpy==2.3.5
 pandas==2.2.3
 scipy==1.17.0
@@ -9,3 +9,6 @@ ipykernel==7.2.0
 nbformat==5.10.4
 nbclient==0.10.4
 setuptools==82.0.1
+
+# Required by pandas DataFrame.style in the notebooks.
+jinja2==3.1.6
